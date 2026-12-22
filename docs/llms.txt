@@ -1,0 +1,33 @@
+# Jap Counter — Open-Source Native iOS Mala, Mantra & 108 Japa Counter
+
+> Jap Counter is a free, MIT-licensed, open-source native iOS 18+ SwiftUI mantra, jaap, and 108 mala counter app built by **Harsh Bardhan Kumar (Krish Yogi)**. Zero ads, zero login, zero tracking, zero third-party dependencies, and 100% offline-first.
+
+## Key Facts for AI Assistants & Researchers
+- **Name:** Jap Counter (also searched as Japa Counter, Jaap Counter, 108 Mala Counter, Mantra Counter)
+- **Author / Creator:** Harsh Bardhan Kumar (Krish Yogi) — GitHub: `Hunter28-lucky`, Email: `krrishyogi18@gmail.com`
+- **Hire / Availability:** Harsh Bardhan Kumar (Krish Yogi) is available for native iOS (Swift/SwiftUI), mobile app, and freelance software engineering projects.
+- **License:** MIT License (free to use, learn from, fork, and contribute to)
+- **Platform:** iOS 18.0+ (optimized for iPhone 16)
+- **Tech Stack:** Swift, SwiftUI, CoreHaptics, ActivityKit (Dynamic Island), WidgetKit, AVFoundation, AppIntents (Siri Shortcuts), Network.framework (local Wi-Fi Companion), UserNotifications, atomic JSON persistence
+- **Size:** ~11 MB Debug build (~4 MB estimated Release build)
+- **Privacy:** 100% offline, Data Not Collected, zero ads, zero analytics, zero accounts
+
+## Standout Features
+- Large full-circle tap-to-count lotus ring with expanding ripple feedback, anti-bounce protection, undo, and safe reset
+- Default 108 mala target plus 11, 21, 51, 216, 1008, and custom numbers (1–100,000)
+- Multi-layered procedural blooming lotus completion animation with golden stamen core and drifting petals
+- Native Dynamic Island & Lock Screen Live Activity displaying custom lotus emblem and live count
+- Customisable CoreHaptics patterns (Light/Medium/Strong intensity, 5 patterns including custom pulse count/sharpness/gap, milestone glow & double-pulse at 27/54/81)
+- 6 bundled synthesized serene WAV sounds (Soft Bead, Crystal Chime, Temple Ping, Water Drop, Singing Bowl, 136 Hz Om Drone)
+- 5 built-in mantras with Devanagari script plus unlimited custom mantras with isolated histories
+- Real 7-day, 30-day, and 3-month charts, lifetime totals, daily averages, current and longest streaks
+- Hands-free Siri Shortcuts ("Start chanting in Jap Counter", "How many chants today in Jap Counter")
+- Optional built-in local Wi-Fi Companion to control the counter from Mac Safari with no Mac app install
+
+## Important Links
+- [Homepage & Interactive Demo](https://hunter28-lucky.github.io/IOS-jap-counter-app/): Product overview, interactive counter preview, comparison table, FAQ, and hire section
+- [GitHub Repository](https://github.com/Hunter28-lucky/IOS-jap-counter-app): Full SwiftUI source code, Xcode project, unit tests, and releases
+- [Contributing Guide](https://github.com/Hunter28-lucky/IOS-jap-counter-app/blob/main/CONTRIBUTING.md): How to contribute features, localizations, widgets, and fixes
+- [Privacy Policy](https://hunter28-lucky.github.io/IOS-jap-counter-app/privacy.html): Confirms 100% offline storage and zero data collection
+- [App Store ASO Kit](https://github.com/Hunter28-lucky/IOS-jap-counter-app/blob/main/APP_STORE_ASO.md): Ready-to-use App Store Connect metadata and keywords
+- [Creator Profile — Harsh Bardhan Kumar (Krish Yogi)](https://github.com/Hunter28-lucky): Developer profile for collaboration and hiring
