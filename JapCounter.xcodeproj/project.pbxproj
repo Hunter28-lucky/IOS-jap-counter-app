@@ -1,0 +1,654 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		1812410D7D62F111E5DB06A1 /* SharedLotusShape.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5587ED155427AF3D12B856EA /* SharedLotusShape.swift */; };
+		B80BB3183421FAA96B34CC5F /* SharedLotusShape.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5587ED155427AF3D12B856EA /* SharedLotusShape.swift */; };
+		44DCE67E171FFBCE70696E71 /* JapCounterApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 41C7F7A44F78F17020306029 /* JapCounterApp.swift */; };
+		A2FC80227EF9C565AA960228 /* Mantra.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7EA448E0D6F994CF68CA27F3 /* Mantra.swift */; };
+		6FAABC5414C1626AC81D6547 /* PrayerSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = 96F10B072E52B154C78C65A6 /* PrayerSession.swift */; };
+		700B54E7E79B7B1CA4EB8375 /* UserSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = 380179E9A576D850FC324619 /* UserSettings.swift */; };
+		B78764254774BF2F6B23F1A7 /* JapTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = DD060DAD390C1269EDEC333C /* JapTheme.swift */; };
+		9CC93322C780B43F2B8A158C /* CounterEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = E67581D2B883EF969B10EE8C /* CounterEngine.swift */; };
+		41E8E43A14FCF49866443E91 /* CounterManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 48008F7CBBB099BA4470ECBC /* CounterManager.swift */; };
+		F0BD0B1FDF103AC476085F47 /* HapticManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4A03657E61716C029A650E47 /* HapticManager.swift */; };
+		E6BB8AE481D4E56E95507A6A /* JapCounterIntents.swift in Sources */ = {isa = PBXBuildFile; fileRef = 81662DCE00B6A2551CAFFDF3 /* JapCounterIntents.swift */; };
+		34322CBE4D0C23F210904247 /* LiveActivityManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6F3BBD10A3DE158C0D5B69C8 /* LiveActivityManager.swift */; };
+		73B709A6C03B85C9D86343CA /* NotificationManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84CA9CF0D74E2F86A35D5851 /* NotificationManager.swift */; };
+		89E37664F0B918D54DC80CEB /* PersistenceManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 597936B5953D0997AC2501A3 /* PersistenceManager.swift */; };
+		3E9563561CF7C7266A4377A2 /* SoundManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4E471C8719655BB0C4CE366D /* SoundManager.swift */; };
+		8BEAE36743CDB1726272D3FB /* BloomingLotusView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CB6AC735C229AE5EB0409366 /* BloomingLotusView.swift */; };
+		3407D46C3751C66148590965 /* CircularProgressView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E687A65EA7448BECF3B580E8 /* CircularProgressView.swift */; };
+		764360DDFC11ADD6CDD0AF8A /* CounterButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = D097EB65FD3E2EF156BA27B2 /* CounterButton.swift */; };
+		260558074A521D4CC38B8116 /* CustomTabBar.swift in Sources */ = {isa = PBXBuildFile; fileRef = 34FE019C34FC6FEA540D019D /* CustomTabBar.swift */; };
+		60286809C7520F3E366C283B /* LightModeLotusHero.swift in Sources */ = {isa = PBXBuildFile; fileRef = EE4CF0D8B8A7A864C55FEF5E /* LightModeLotusHero.swift */; };
+		87877880D3F616A0B5AD0397 /* LotusGlyph.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0245AF980E7F28D664A1006F /* LotusGlyph.swift */; };
+		8A1C7557B7D01E7FDF8F6A59 /* StatCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3C1A5C6E697706AF71B14AFF /* StatCard.swift */; };
+		4E56CAA8AA37DB6105B5904F /* ActivityHistoryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04D79BF9C74823D490699BDB /* ActivityHistoryView.swift */; };
+		B76768391676A9B46B7B91E1 /* CompletionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D3B8FE42D0E7ADCDEDB53C8F /* CompletionView.swift */; };
+		A06573987637085551A4F065 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 68A01F94E971FDA834671B12 /* ContentView.swift */; };
+		9520D0619824DA40809D17C6 /* CounterView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C407DF8A53461AB1080D35ED /* CounterView.swift */; };
+		6E6857874FEDABEC219FE2E5 /* HapticSettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F104BE6E86027FA03687E231 /* HapticSettingsView.swift */; };
+		BA36C97560CFC78FF3F733E6 /* HistoryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3F693B88D7B993DA60CD31C0 /* HistoryView.swift */; };
+		6F7F1845A3C2CB1FF6A5416C /* MantraSelectionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 206BAF7BFF7554C4C140B012 /* MantraSelectionView.swift */; };
+		0A6F8BDF1A166D0D33AC88D0 /* MoreStatsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6EEE0C4C48F81692518AC441 /* MoreStatsView.swift */; };
+		EB411D9214EF241937F8EBF2 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B8CD586F67C43BF505799F5F /* SettingsView.swift */; };
+		BA8852FA33748F4C09DF2264 /* SoundSettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B19CB5A34EE619889DD7752E /* SoundSettingsView.swift */; };
+		51EEFA8949656179EAC68238 /* TargetSelectionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D6F457896AC9EDA465840220 /* TargetSelectionView.swift */; };
+		670F0E3CD24F0157E8833CBB /* JapCounterActivityAttributes.swift in Sources */ = {isa = PBXBuildFile; fileRef = F383E59606598B346CA8C07B /* JapCounterActivityAttributes.swift */; };
+		74FDFDA4E32FB588FDF7AFE4 /* JapCounterActivityAttributes.swift in Sources */ = {isa = PBXBuildFile; fileRef = F383E59606598B346CA8C07B /* JapCounterActivityAttributes.swift */; };
+		9DC9372891812C11624B47D6 /* JapCounterWidgetBundle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8EC0CCC880F9038C0E0F1972 /* JapCounterWidgetBundle.swift */; };
+		98A59B31E5599E76CA0308EB /* JapCounterLiveActivity.swift in Sources */ = {isa = PBXBuildFile; fileRef = 33B853E4A53A9F91319239D3 /* JapCounterLiveActivity.swift */; };
+		79D4FA0E8511866808DEC3B4 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 617AF452B7044BD82346A29B /* Assets.xcassets */; };
+		15E527773DE4CBF188625955 /* ambience_om_drone.wav in Resources */ = {isa = PBXBuildFile; fileRef = 5AEF252B30F588731EF4B6DD /* ambience_om_drone.wav */; };
+		A5B89D65AD1E9766D8B687BB /* completion_singing_bowl.wav in Resources */ = {isa = PBXBuildFile; fileRef = 26EB30510EF8D75C360861B3 /* completion_singing_bowl.wav */; };
+		C60A10753AC1CCCF85510905 /* count_crystal_chime.wav in Resources */ = {isa = PBXBuildFile; fileRef = B0F2A33D6855BDFF476AFDF6 /* count_crystal_chime.wav */; };
+		1E2FDFABE29B7C3C14CB78DE /* count_soft_bead.wav in Resources */ = {isa = PBXBuildFile; fileRef = E141F4E9FD16544C3175BFF9 /* count_soft_bead.wav */; };
+		313FA3E508DA19BD363B29B7 /* count_temple_ping.wav in Resources */ = {isa = PBXBuildFile; fileRef = A8C1F744D0173E52FAE53AB6 /* count_temple_ping.wav */; };
+		F55C35A5B65CC59C26C98AC9 /* count_water_drop.wav in Resources */ = {isa = PBXBuildFile; fileRef = 559359AA3BCC21D782635F21 /* count_water_drop.wav */; };
+		12265AF9FABE6EEA925BBEBF /* JapCounterWidget.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 351033E38D1BFB913749D8E4 /* JapCounterWidget.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		B77070C32ED183BE3DE40641 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 5CD759D4193846E4910FD9BB /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 857ACF9FF215F94D99DC33CD;
+			remoteInfo = JapCounterWidget;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		D3FD86C12B359E1142C682BF /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				12265AF9FABE6EEA925BBEBF /* JapCounterWidget.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		5587ED155427AF3D12B856EA /* SharedLotusShape.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SharedLotusShape.swift"; sourceTree = "<group>"; };
+		41C7F7A44F78F17020306029 /* JapCounterApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "JapCounterApp.swift"; sourceTree = "<group>"; };
+		7EA448E0D6F994CF68CA27F3 /* Mantra.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Mantra.swift"; sourceTree = "<group>"; };
+		96F10B072E52B154C78C65A6 /* PrayerSession.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "PrayerSession.swift"; sourceTree = "<group>"; };
+		380179E9A576D850FC324619 /* UserSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "UserSettings.swift"; sourceTree = "<group>"; };
+		DD060DAD390C1269EDEC333C /* JapTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "JapTheme.swift"; sourceTree = "<group>"; };
+		E67581D2B883EF969B10EE8C /* CounterEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "CounterEngine.swift"; sourceTree = "<group>"; };
+		48008F7CBBB099BA4470ECBC /* CounterManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "CounterManager.swift"; sourceTree = "<group>"; };
+		4A03657E61716C029A650E47 /* HapticManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "HapticManager.swift"; sourceTree = "<group>"; };
+		81662DCE00B6A2551CAFFDF3 /* JapCounterIntents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "JapCounterIntents.swift"; sourceTree = "<group>"; };
+		6F3BBD10A3DE158C0D5B69C8 /* LiveActivityManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "LiveActivityManager.swift"; sourceTree = "<group>"; };
+		84CA9CF0D74E2F86A35D5851 /* NotificationManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "NotificationManager.swift"; sourceTree = "<group>"; };
+		597936B5953D0997AC2501A3 /* PersistenceManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "PersistenceManager.swift"; sourceTree = "<group>"; };
+		4E471C8719655BB0C4CE366D /* SoundManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SoundManager.swift"; sourceTree = "<group>"; };
+		CB6AC735C229AE5EB0409366 /* BloomingLotusView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "BloomingLotusView.swift"; sourceTree = "<group>"; };
+		E687A65EA7448BECF3B580E8 /* CircularProgressView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "CircularProgressView.swift"; sourceTree = "<group>"; };
+		D097EB65FD3E2EF156BA27B2 /* CounterButton.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "CounterButton.swift"; sourceTree = "<group>"; };
+		34FE019C34FC6FEA540D019D /* CustomTabBar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "CustomTabBar.swift"; sourceTree = "<group>"; };
+		EE4CF0D8B8A7A864C55FEF5E /* LightModeLotusHero.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "LightModeLotusHero.swift"; sourceTree = "<group>"; };
+		0245AF980E7F28D664A1006F /* LotusGlyph.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "LotusGlyph.swift"; sourceTree = "<group>"; };
+		3C1A5C6E697706AF71B14AFF /* StatCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "StatCard.swift"; sourceTree = "<group>"; };
+		04D79BF9C74823D490699BDB /* ActivityHistoryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ActivityHistoryView.swift"; sourceTree = "<group>"; };
+		D3B8FE42D0E7ADCDEDB53C8F /* CompletionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "CompletionView.swift"; sourceTree = "<group>"; };
+		68A01F94E971FDA834671B12 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ContentView.swift"; sourceTree = "<group>"; };
+		C407DF8A53461AB1080D35ED /* CounterView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "CounterView.swift"; sourceTree = "<group>"; };
+		F104BE6E86027FA03687E231 /* HapticSettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "HapticSettingsView.swift"; sourceTree = "<group>"; };
+		3F693B88D7B993DA60CD31C0 /* HistoryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "HistoryView.swift"; sourceTree = "<group>"; };
+		206BAF7BFF7554C4C140B012 /* MantraSelectionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "MantraSelectionView.swift"; sourceTree = "<group>"; };
+		6EEE0C4C48F81692518AC441 /* MoreStatsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "MoreStatsView.swift"; sourceTree = "<group>"; };
+		B8CD586F67C43BF505799F5F /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SettingsView.swift"; sourceTree = "<group>"; };
+		B19CB5A34EE619889DD7752E /* SoundSettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SoundSettingsView.swift"; sourceTree = "<group>"; };
+		D6F457896AC9EDA465840220 /* TargetSelectionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "TargetSelectionView.swift"; sourceTree = "<group>"; };
+		F383E59606598B346CA8C07B /* JapCounterActivityAttributes.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "JapCounterActivityAttributes.swift"; sourceTree = "<group>"; };
+		8EC0CCC880F9038C0E0F1972 /* JapCounterWidgetBundle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "JapCounterWidgetBundle.swift"; sourceTree = "<group>"; };
+		33B853E4A53A9F91319239D3 /* JapCounterLiveActivity.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "JapCounterLiveActivity.swift"; sourceTree = "<group>"; };
+		E5C8182B135E0746C54ACD94 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "Info.plist"; sourceTree = "<group>"; };
+		617AF452B7044BD82346A29B /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Assets.xcassets"; sourceTree = "<group>"; };
+		4A4C68C7DA7006139C672553 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "Info.plist"; sourceTree = "<group>"; };
+		5AEF252B30F588731EF4B6DD /* ambience_om_drone.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "ambience_om_drone.wav"; sourceTree = "<group>"; };
+		26EB30510EF8D75C360861B3 /* completion_singing_bowl.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "completion_singing_bowl.wav"; sourceTree = "<group>"; };
+		B0F2A33D6855BDFF476AFDF6 /* count_crystal_chime.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "count_crystal_chime.wav"; sourceTree = "<group>"; };
+		E141F4E9FD16544C3175BFF9 /* count_soft_bead.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "count_soft_bead.wav"; sourceTree = "<group>"; };
+		A8C1F744D0173E52FAE53AB6 /* count_temple_ping.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "count_temple_ping.wav"; sourceTree = "<group>"; };
+		559359AA3BCC21D782635F21 /* count_water_drop.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "count_water_drop.wav"; sourceTree = "<group>"; };
+		4B5BCEA954691D8D013B9447 /* JapCounter.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = JapCounter.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		351033E38D1BFB913749D8E4 /* JapCounterWidget.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = JapCounterWidget.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		D094FC452A7FF582EABBFB87 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		2C7BEB05973F361F9031EA53 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		F729E66E55007E055E036E6F = {
+			isa = PBXGroup;
+			children = (
+				C37A43DB4A12A6E6A19E5E50 /* JapCounter */,
+				0F9AE0DB3516EAF0E3724C13 /* Shared */,
+				AA352E07E5532407E4DF3319 /* JapCounterWidget */,
+				B65B87CF128A44E5BA45FFD4 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		C37A43DB4A12A6E6A19E5E50 /* JapCounter */ = {
+			isa = PBXGroup;
+			children = (
+				76E0023CFA6ABCC46117516E /* App */,
+				439725C5F6F27B598C224126 /* Models */,
+				EBDB3BFC6AD072027F960C81 /* Theme */,
+				4FE252C9E0F460095F305995 /* Services */,
+				B2B7F1815D98571B5F45D267 /* Components */,
+				9F0F019E93DB26A2C6571D44 /* Views */,
+				8A76BB96976ACE713635CF95 /* Resources */,
+				4A4C68C7DA7006139C672553 /* Info.plist */,
+			);
+			path = JapCounter;
+			sourceTree = "<group>";
+		};
+		0F9AE0DB3516EAF0E3724C13 /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				F383E59606598B346CA8C07B /* JapCounterActivityAttributes.swift */,
+				5587ED155427AF3D12B856EA /* SharedLotusShape.swift */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		AA352E07E5532407E4DF3319 /* JapCounterWidget */ = {
+			isa = PBXGroup;
+			children = (
+				8EC0CCC880F9038C0E0F1972 /* JapCounterWidgetBundle.swift */,
+				33B853E4A53A9F91319239D3 /* JapCounterLiveActivity.swift */,
+				E5C8182B135E0746C54ACD94 /* Info.plist */,
+			);
+			path = JapCounterWidget;
+			sourceTree = "<group>";
+		};
+		8A76BB96976ACE713635CF95 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				617AF452B7044BD82346A29B /* Assets.xcassets */,
+				6B110877AD202E6260160B0B /* Sounds */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		6B110877AD202E6260160B0B /* Sounds */ = {
+			isa = PBXGroup;
+			children = (
+				5AEF252B30F588731EF4B6DD /* ambience_om_drone.wav */,
+				26EB30510EF8D75C360861B3 /* completion_singing_bowl.wav */,
+				B0F2A33D6855BDFF476AFDF6 /* count_crystal_chime.wav */,
+				E141F4E9FD16544C3175BFF9 /* count_soft_bead.wav */,
+				A8C1F744D0173E52FAE53AB6 /* count_temple_ping.wav */,
+				559359AA3BCC21D782635F21 /* count_water_drop.wav */,
+			);
+			path = Sounds;
+			sourceTree = "<group>";
+		};
+		B65B87CF128A44E5BA45FFD4 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				4B5BCEA954691D8D013B9447 /* JapCounter.app */,
+				351033E38D1BFB913749D8E4 /* JapCounterWidget.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		76E0023CFA6ABCC46117516E /* App */ = {
+			isa = PBXGroup;
+			children = (
+				41C7F7A44F78F17020306029 /* JapCounterApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		439725C5F6F27B598C224126 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				7EA448E0D6F994CF68CA27F3 /* Mantra.swift */,
+				96F10B072E52B154C78C65A6 /* PrayerSession.swift */,
+				380179E9A576D850FC324619 /* UserSettings.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		EBDB3BFC6AD072027F960C81 /* Theme */ = {
+			isa = PBXGroup;
+			children = (
+				DD060DAD390C1269EDEC333C /* JapTheme.swift */,
+			);
+			path = Theme;
+			sourceTree = "<group>";
+		};
+		4FE252C9E0F460095F305995 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				E67581D2B883EF969B10EE8C /* CounterEngine.swift */,
+				48008F7CBBB099BA4470ECBC /* CounterManager.swift */,
+				4A03657E61716C029A650E47 /* HapticManager.swift */,
+				81662DCE00B6A2551CAFFDF3 /* JapCounterIntents.swift */,
+				6F3BBD10A3DE158C0D5B69C8 /* LiveActivityManager.swift */,
+				84CA9CF0D74E2F86A35D5851 /* NotificationManager.swift */,
+				597936B5953D0997AC2501A3 /* PersistenceManager.swift */,
+				4E471C8719655BB0C4CE366D /* SoundManager.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		B2B7F1815D98571B5F45D267 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				CB6AC735C229AE5EB0409366 /* BloomingLotusView.swift */,
+				E687A65EA7448BECF3B580E8 /* CircularProgressView.swift */,
+				D097EB65FD3E2EF156BA27B2 /* CounterButton.swift */,
+				34FE019C34FC6FEA540D019D /* CustomTabBar.swift */,
+				EE4CF0D8B8A7A864C55FEF5E /* LightModeLotusHero.swift */,
+				0245AF980E7F28D664A1006F /* LotusGlyph.swift */,
+				3C1A5C6E697706AF71B14AFF /* StatCard.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		9F0F019E93DB26A2C6571D44 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				04D79BF9C74823D490699BDB /* ActivityHistoryView.swift */,
+				D3B8FE42D0E7ADCDEDB53C8F /* CompletionView.swift */,
+				68A01F94E971FDA834671B12 /* ContentView.swift */,
+				C407DF8A53461AB1080D35ED /* CounterView.swift */,
+				F104BE6E86027FA03687E231 /* HapticSettingsView.swift */,
+				3F693B88D7B993DA60CD31C0 /* HistoryView.swift */,
+				206BAF7BFF7554C4C140B012 /* MantraSelectionView.swift */,
+				6EEE0C4C48F81692518AC441 /* MoreStatsView.swift */,
+				B8CD586F67C43BF505799F5F /* SettingsView.swift */,
+				B19CB5A34EE619889DD7752E /* SoundSettingsView.swift */,
+				D6F457896AC9EDA465840220 /* TargetSelectionView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		2EE6143173BE6E184E03E80D /* JapCounter */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 3EB90D874DDD1FB60689C823 /* Build configuration list for PBXNativeTarget "JapCounter" */;
+			buildPhases = (
+				92B3EB669BA5E7422F89C66A /* Sources */,
+				D094FC452A7FF582EABBFB87 /* Frameworks */,
+				2FC4CE622DAE6AA3B9376267 /* Resources */,
+				D3FD86C12B359E1142C682BF /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				43535A65C8677F185B2EB4D9 /* PBXTargetDependency */,
+			);
+			name = JapCounter;
+			productName = JapCounter;
+			productReference = 4B5BCEA954691D8D013B9447 /* JapCounter.app */;
+			productType = "com.apple.product-type.application";
+		};
+		857ACF9FF215F94D99DC33CD /* JapCounterWidget */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 0686693301BB4539D8D4DC91 /* Build configuration list for PBXNativeTarget "JapCounterWidget" */;
+			buildPhases = (
+				2A45890A284317BBE4BD8257 /* Sources */,
+				2C7BEB05973F361F9031EA53 /* Frameworks */,
+				A5C5F9AC7B8A5321C5A6E486 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = JapCounterWidget;
+			productName = JapCounterWidget;
+			productReference = 351033E38D1BFB913749D8E4 /* JapCounterWidget.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		5CD759D4193846E4910FD9BB /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					2EE6143173BE6E184E03E80D = {
+						CreatedOnToolsVersion = 16.0;
+					};
+					857ACF9FF215F94D99DC33CD = {
+						CreatedOnToolsVersion = 16.0;
+					};
+				};
+			};
+			buildConfigurationList = 2B87B79F25F1B4B886BB44B8 /* Build configuration list for PBXProject "JapCounter" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = F729E66E55007E055E036E6F;
+			productRefGroup = B65B87CF128A44E5BA45FFD4 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				2EE6143173BE6E184E03E80D /* JapCounter */,
+				857ACF9FF215F94D99DC33CD /* JapCounterWidget */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		2FC4CE622DAE6AA3B9376267 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				79D4FA0E8511866808DEC3B4 /* Assets.xcassets in Resources */,
+				15E527773DE4CBF188625955 /* ambience_om_drone.wav in Resources */,
+				A5B89D65AD1E9766D8B687BB /* completion_singing_bowl.wav in Resources */,
+				C60A10753AC1CCCF85510905 /* count_crystal_chime.wav in Resources */,
+				1E2FDFABE29B7C3C14CB78DE /* count_soft_bead.wav in Resources */,
+				313FA3E508DA19BD363B29B7 /* count_temple_ping.wav in Resources */,
+				F55C35A5B65CC59C26C98AC9 /* count_water_drop.wav in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A5C5F9AC7B8A5321C5A6E486 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		92B3EB669BA5E7422F89C66A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				44DCE67E171FFBCE70696E71 /* JapCounterApp.swift in Sources */,
+				A2FC80227EF9C565AA960228 /* Mantra.swift in Sources */,
+				6FAABC5414C1626AC81D6547 /* PrayerSession.swift in Sources */,
+				700B54E7E79B7B1CA4EB8375 /* UserSettings.swift in Sources */,
+				B78764254774BF2F6B23F1A7 /* JapTheme.swift in Sources */,
+				9CC93322C780B43F2B8A158C /* CounterEngine.swift in Sources */,
+				41E8E43A14FCF49866443E91 /* CounterManager.swift in Sources */,
+				F0BD0B1FDF103AC476085F47 /* HapticManager.swift in Sources */,
+				E6BB8AE481D4E56E95507A6A /* JapCounterIntents.swift in Sources */,
+				34322CBE4D0C23F210904247 /* LiveActivityManager.swift in Sources */,
+				73B709A6C03B85C9D86343CA /* NotificationManager.swift in Sources */,
+				89E37664F0B918D54DC80CEB /* PersistenceManager.swift in Sources */,
+				3E9563561CF7C7266A4377A2 /* SoundManager.swift in Sources */,
+				8BEAE36743CDB1726272D3FB /* BloomingLotusView.swift in Sources */,
+				3407D46C3751C66148590965 /* CircularProgressView.swift in Sources */,
+				764360DDFC11ADD6CDD0AF8A /* CounterButton.swift in Sources */,
+				260558074A521D4CC38B8116 /* CustomTabBar.swift in Sources */,
+				60286809C7520F3E366C283B /* LightModeLotusHero.swift in Sources */,
+				87877880D3F616A0B5AD0397 /* LotusGlyph.swift in Sources */,
+				8A1C7557B7D01E7FDF8F6A59 /* StatCard.swift in Sources */,
+				4E56CAA8AA37DB6105B5904F /* ActivityHistoryView.swift in Sources */,
+				B76768391676A9B46B7B91E1 /* CompletionView.swift in Sources */,
+				A06573987637085551A4F065 /* ContentView.swift in Sources */,
+				9520D0619824DA40809D17C6 /* CounterView.swift in Sources */,
+				6E6857874FEDABEC219FE2E5 /* HapticSettingsView.swift in Sources */,
+				BA36C97560CFC78FF3F733E6 /* HistoryView.swift in Sources */,
+				6F7F1845A3C2CB1FF6A5416C /* MantraSelectionView.swift in Sources */,
+				0A6F8BDF1A166D0D33AC88D0 /* MoreStatsView.swift in Sources */,
+				EB411D9214EF241937F8EBF2 /* SettingsView.swift in Sources */,
+				BA8852FA33748F4C09DF2264 /* SoundSettingsView.swift in Sources */,
+				51EEFA8949656179EAC68238 /* TargetSelectionView.swift in Sources */,
+				670F0E3CD24F0157E8833CBB /* JapCounterActivityAttributes.swift in Sources */,
+				1812410D7D62F111E5DB06A1 /* SharedLotusShape.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		2A45890A284317BBE4BD8257 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				74FDFDA4E32FB588FDF7AFE4 /* JapCounterActivityAttributes.swift in Sources */,
+				B80BB3183421FAA96B34CC5F /* SharedLotusShape.swift in Sources */,
+				9DC9372891812C11624B47D6 /* JapCounterWidgetBundle.swift in Sources */,
+				98A59B31E5599E76CA0308EB /* JapCounterLiveActivity.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		43535A65C8677F185B2EB4D9 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 857ACF9FF215F94D99DC33CD /* JapCounterWidget */;
+			targetProxy = B77070C32ED183BE3DE40641 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		CAAC790D906811202FF4D8AB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		80894C69F0F8C81CB4745488 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_VERSION = 5.0;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		3F091AE9BC367E24CB6A4D92 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = X8YZYX76ZK;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = JapCounter/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.japcounter.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		964E285EEF19ADC739691751 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = X8YZYX76ZK;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = JapCounter/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.japcounter.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		6DFBFDC095BB093E6F6B6849 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = X8YZYX76ZK;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = JapCounterWidget/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.japcounter.app.widget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		4C923CD0944D99BC69B445F5 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = X8YZYX76ZK;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = JapCounterWidget/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.japcounter.app.widget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		2B87B79F25F1B4B886BB44B8 /* Build configuration list for PBXProject "JapCounter" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CAAC790D906811202FF4D8AB /* Debug */,
+				80894C69F0F8C81CB4745488 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		3EB90D874DDD1FB60689C823 /* Build configuration list for PBXNativeTarget "JapCounter" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3F091AE9BC367E24CB6A4D92 /* Debug */,
+				964E285EEF19ADC739691751 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		0686693301BB4539D8D4DC91 /* Build configuration list for PBXNativeTarget "JapCounterWidget" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6DFBFDC095BB093E6F6B6849 /* Debug */,
+				4C923CD0944D99BC69B445F5 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 5CD759D4193846E4910FD9BB /* Project object */;
+}
