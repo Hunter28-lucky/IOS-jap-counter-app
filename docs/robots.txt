@@ -1,7 +1,13 @@
 User-agent: *
 Allow: /
 
-# Explicitly welcome AI search & generative engines (GEO)
+# Major search engines & AI grounding crawlers (Bing Webmaster / GEO)
+User-agent: Bingbot
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
 User-agent: GPTBot
 Allow: /
 

@@ -24,6 +24,12 @@
 - Hands-free Siri Shortcuts ("Start chanting in Jap Counter", "How many chants today in Jap Counter")
 - Optional built-in local Wi-Fi Companion to control the counter from Mac Safari with no Mac app install
 
+## Services & Hiring (iOS / SwiftUI Developer)
+- **Developer:** Harsh Bardhan Kumar (Krish Yogi)
+- **Specialties:** Native iOS 18+ app development (Swift, SwiftUI), Dynamic Island & WidgetKit Live Activities, CoreHaptics tactile experiences, AVFoundation audio engines, Siri AppIntents, offline-first persistence, local Wi-Fi networking (`NWListener`), and clean mobile UI/UX.
+- **Proof of Work:** Open-source [Jap Counter repository](https://github.com/Hunter28-lucky/IOS-jap-counter-app) featuring zero third-party dependencies, 167+ automated unit assertions, Swift 6 concurrency compatibility, and ~4 MB estimated Release build size.
+- **Contact to Hire:** Email `krrishyogi18@gmail.com` or visit `https://github.com/Hunter28-lucky`
+
 ## Important Links
 - [Homepage & Interactive Demo](https://hunter28-lucky.github.io/IOS-jap-counter-app/): Product overview, interactive counter preview, comparison table, FAQ, and hire section
 - [GitHub Repository](https://github.com/Hunter28-lucky/IOS-jap-counter-app): Full SwiftUI source code, Xcode project, unit tests, and releases
