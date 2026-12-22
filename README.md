@@ -173,15 +173,15 @@ Want to launch this on the App Store yourself or learn mobile ASO? Check out [AP
 
 ---
 
-## Hire Me / Work With Me
+## Hire Me / Why Hire Harsh Bardhan Kumar (Krish Yogi) for iOS?
 
-This app was designed, architected, and built by **Harsh Bardhan Kumar (Krish Yogi)**.
+This app was designed, architected, and built by **Harsh Bardhan Kumar (Krish Yogi)** — open for **freelance, contract, and full-time native iOS / SwiftUI development** worldwide.
 
-I build fast, polished, production-quality **native iOS (Swift / SwiftUI)** apps, **full-stack products**, and **modern web/mobile experiences**. If you're looking for a developer for your next app, freelance project, collaboration, or full-time role — **feel free to reach out and hire me!**
-
-- **Name:** Harsh Bardhan Kumar *(Krish Yogi)*
-- **Email:** [krrishyogi18@gmail.com](mailto:krrishyogi18@gmail.com)
+- **Native Apple Stack:** Swift, SwiftUI, iOS 18+, Dynamic Island / ActivityKit, WidgetKit, CoreHaptics, AVFoundation, Siri AppIntents & Network.framework.
+- **Proof of Work:** Zero unnecessary dependencies, `~4 MB` estimated Release build, atomic crash-safe persistence, 167+ unit assertions, and pixel-faithful dark/light UI — all inspectable right in this repo.
+- **Email:** [krrishyogi18@gmail.com](mailto:krrishyogi18@gmail.com?subject=Hire%20Harsh%20Bardhan%20Kumar%20%E2%80%94%20iOS%20Development)
 - **GitHub:** [github.com/Hunter28-lucky](https://github.com/Hunter28-lucky)
+- **Live Site:** [hunter28-lucky.github.io/IOS-jap-counter-app](https://hunter28-lucky.github.io/IOS-jap-counter-app/)
 - **Project Issues / Contact:** [Open an Issue](https://github.com/Hunter28-lucky/IOS-jap-counter-app/issues)
 
 ---
