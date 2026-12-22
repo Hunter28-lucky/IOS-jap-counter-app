@@ -40,12 +40,23 @@ public final class CounterManager: ObservableObject {
     }
     @Published public var statusToast: String? = nil
     @Published public var milestonePulseID: Int = 0
+    @Published public var companionEnabled: Bool = false {
+        didSet {
+            if companionEnabled {
+                companionServer.start()
+            } else {
+                companionServer.stop()
+            }
+        }
+    }
+    @Published public private(set) var companionURL: String? = nil
 
     public let persistence: PersistenceManager
     public let hapticManager: HapticManager
     public let soundManager: SoundManager
     public let notificationManager: NotificationManager
     public let liveActivityManager: LiveActivityManager
+    public let companionServer: LocalCompanionServer
 
     private var toastTask: Task<Void, Never>?
     private var isPresentingCompletion = false
@@ -55,7 +66,8 @@ public final class CounterManager: ObservableObject {
         hapticManager: HapticManager? = nil,
         soundManager: SoundManager? = nil,
         notificationManager: NotificationManager? = nil,
-        liveActivityManager: LiveActivityManager? = nil
+        liveActivityManager: LiveActivityManager? = nil,
+        companionServer: LocalCompanionServer? = nil
     ) {
         self.persistence = persistence
         self.hapticManager = hapticManager ?? HapticManager()
@@ -63,6 +75,8 @@ public final class CounterManager: ObservableObject {
         self.soundManager = resolvedSoundManager
         self.notificationManager = notificationManager ?? NotificationManager()
         self.liveActivityManager = liveActivityManager ?? LiveActivityManager()
+        let resolvedCompanion = companionServer ?? LocalCompanionServer()
+        self.companionServer = resolvedCompanion
 
         let loaded = persistence.load()
         self.engine = CounterEngine(snapshot: loaded)
@@ -73,6 +87,51 @@ public final class CounterManager: ObservableObject {
             volume: loaded.settings.ambienceVolume,
             isAppActive: true
         )
+
+        resolvedCompanion.onIncrement = { [weak self] in self?.increment() }
+        resolvedCompanion.onUndo = { [weak self] in self?.undo() }
+        resolvedCompanion.onReset = { [weak self] in self?.resetCurrentCounter() }
+        resolvedCompanion.onSelectTarget = { [weak self] t in self?.setTarget(t) }
+        resolvedCompanion.onSelectMantra = { [weak self] id in
+            guard let self, let m = self.mantras.first(where: { $0.id == id }) else { return }
+            self.selectMantra(m)
+        }
+        resolvedCompanion.stateJSONProvider = { [weak self] in
+            self?.companionStateJSON() ?? Data("{}".utf8)
+        }
+        Task { @MainActor [weak self] in
+            guard let self else { return }
+            for await url in resolvedCompanion.$serverURLString.values {
+                self.companionURL = url
+            }
+        }
+    }
+
+    private func companionStateJSON() -> Data {
+        struct MantraDTO: Encodable { let id: String; let name: String }
+        struct StateDTO: Encodable {
+            let currentCount: Int
+            let targetCount: Int
+            let roundsToday: Int
+            let totalToday: Int
+            let streak: Int
+            let mantraName: String
+            let scriptText: String?
+            let selectedMantraID: String
+            let mantras: [MantraDTO]
+        }
+        let dto = StateDTO(
+            currentCount: currentCount,
+            targetCount: currentTarget,
+            roundsToday: todayRounds,
+            totalToday: todayTotal,
+            streak: currentStreak,
+            mantraName: selectedMantra.name,
+            scriptText: selectedMantra.displayScript,
+            selectedMantraID: selectedMantra.id.uuidString,
+            mantras: mantras.map { MantraDTO(id: $0.id.uuidString, name: $0.name) }
+        )
+        return (try? JSONEncoder().encode(dto)) ?? Data("{}".utf8)
     }
 
     // MARK: - Read-only Convenience Accessors

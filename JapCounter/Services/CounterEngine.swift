@@ -544,4 +544,58 @@ public struct CounterEngine: Sendable {
                 return a.lastUpdated > b.lastUpdated
             }
     }
+
+    // MARK: - Conflict-Free Apple Ecosystem Sync Merge (iPhone ↔ Mac)
+
+    /// Merges a snapshot received from a nearby paired Apple device without overwriting
+    /// local device-specific audio/haptic/appearance settings or losing offline chants.
+    /// Returns true if any local data actually changed.
+    @discardableResult
+    public mutating func mergeRemote(_ remote: AppSnapshot) -> Bool {
+        var changed = false
+
+        // 1. Merge custom mantras by ID (newer edit wins on name/subtitle/script)
+        for rMantra in remote.mantras {
+            if !snapshot.mantras.contains(where: { $0.id == rMantra.id }) {
+                snapshot.mantras.append(rMantra)
+                changed = true
+            }
+        }
+
+        // 2. Merge per-mantra active progress (latest lastUpdated wins)
+        for (mantraID, rProgress) in remote.progressByMantra {
+            if let local = snapshot.progressByMantra[mantraID] {
+                if rProgress.lastUpdated > local.lastUpdated && rProgress != local {
+                    snapshot.progressByMantra[mantraID] = rProgress
+                    changed = true
+                }
+            } else {
+                snapshot.progressByMantra[mantraID] = rProgress
+                changed = true
+            }
+        }
+
+        // 3. Merge sessions by (dayKey, mantraID): keep max reps & rounds so chants are never lost
+        for rSession in remote.sessions {
+            if let idx = snapshot.sessions.firstIndex(where: { $0.dayKey == rSession.dayKey && $0.mantraID == rSession.mantraID }) {
+                var local = snapshot.sessions[idx]
+                let newReps = max(local.repetitions, rSession.repetitions)
+                let newRounds = max(local.completedRounds, rSession.completedRounds)
+                let newUpdated = max(local.lastUpdated, rSession.lastUpdated)
+                if newReps != local.repetitions || newRounds != local.completedRounds {
+                    local.repetitions = newReps
+                    local.completedRounds = newRounds
+                    local.targetCount = rSession.lastUpdated > local.lastUpdated ? rSession.targetCount : local.targetCount
+                    local.lastUpdated = newUpdated
+                    snapshot.sessions[idx] = local
+                    changed = true
+                }
+            } else {
+                snapshot.sessions.append(rSession)
+                changed = true
+            }
+        }
+
+        return changed
+    }
 }

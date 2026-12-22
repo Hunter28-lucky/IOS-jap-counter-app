@@ -251,6 +251,34 @@ public struct SettingsView: View {
 
                             rowDivider
 
+                            settingsToggleRow(
+                                icon: "wifi",
+                                iconColor: manager.companionEnabled ? JapTheme.successGreen : JapTheme.lavender,
+                                title: "Wi-Fi Companion (Mac Browser)",
+                                isOn: Binding(
+                                    get: { manager.companionEnabled },
+                                    set: { val in manager.companionEnabled = val }
+                                )
+                            )
+
+                            if manager.companionEnabled, let url = manager.companionURL {
+                                HStack(spacing: 8) {
+                                    Text("Open in Mac Safari:")
+                                        .font(.system(size: 12))
+                                        .foregroundStyle(JapTheme.secondaryText(scheme))
+                                    Text(url)
+                                        .font(.system(size: 12.5, weight: .semibold, design: .monospaced))
+                                        .foregroundStyle(JapTheme.lavender)
+                                        .textSelection(.enabled)
+                                    Spacer()
+                                }
+                                .padding(.horizontal, 16)
+                                .padding(.bottom, 12)
+                                .padding(.top, -2)
+                            }
+
+                            rowDivider
+
                             settingsNavRow(
                                 icon: "square.and.arrow.up",
                                 iconColor: JapTheme.lavender,

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://hunter28-lucky.github.io/IOS-jap-counter-app/sitemap.xml

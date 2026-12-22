@@ -41,6 +41,8 @@
 	<string>Dark</string>
 	<key>NSSupportsLiveActivities</key>
 	<true/>
+	<key>NSLocalNetworkUsageDescription</key>
+	<string>Jap Counter lets you control your counter from Safari on your Mac over your local Wi-Fi — no Mac app or internet required.</string>
 	<key>ITSAppUsesNonExemptEncryption</key>
 	<false/>
 </dict>
